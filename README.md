@@ -1,4 +1,4 @@
-# EVRP-CAPACITED
+# EVRP-Capacitated
 
 Final project for the graduate course MO824A (Topics in Combinatorial Optimization) at UNICAMP. The project addresses a capacitated electric vehicle routing problem with time windows and recharging stations, solved with two approaches: a tabu search in Java and a mixed-integer programming model in Python with Gurobi.
 
